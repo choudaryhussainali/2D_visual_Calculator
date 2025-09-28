@@ -2,6 +2,8 @@
 
 A modern, feature-rich web-based calculator with **basic**, **scientific**, and **memory** modes. Designed with a sleek UI, animated particle background, and fully responsive layout for seamless use on any device.
 
+<img width="1366" height="599" alt="CALCi" src="https://github.com/user-attachments/assets/19559f87-bfd9-4bc5-9302-cb80e602785f" />
+
 
 ---
 
