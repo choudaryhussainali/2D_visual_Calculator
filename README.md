@@ -2,7 +2,6 @@
 
 A modern, feature-rich web-based calculator with **basic**, **scientific**, and **memory** modes. Designed with a sleek UI, animated particle background, and fully responsive layout for seamless use on any device.
 
-![Preview](https://via.placeholder.com/900x400?text=Premium+Calculator+Pro+Preview)
 
 ---
 
@@ -53,10 +52,7 @@ A modern, feature-rich web-based calculator with **basic**, **scientific**, and 
 
 | Basic Mode                                               | Scientific Mode                                                    | Memory Functions                                           |
 | -------------------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------- |
-| <img width="1366" height="599" alt="CALCi" src="https://github.com/user-attachments/assets/44997772-bafe-4fd4-9721-efd951f0406a" />
- | <img width="1366" height="599" alt="image" src="https://github.com/user-attachments/assets/13481fdf-ca23-4a2e-ab6c-3bf01a7803b2" />
-| <img width="1366" height="599" alt="image" src="https://github.com/user-attachments/assets/98fde960-fc20-43df-888f-aef953d5d1a1" />
- |
+| <img width="1366" height="599" alt="CALCi" src="https://github.com/user-attachments/assets/44997772-bafe-4fd4-9721-efd951f0406a" /> | <img width="1366" height="599" alt="image" src="https://github.com/user-attachments/assets/13481fdf-ca23-4a2e-ab6c-3bf01a7803b2" /> | <img width="1366" height="599" alt="image" src="https://github.com/user-attachments/assets/98fde960-fc20-43df-888f-aef953d5d1a1" /> |
 
 ---
 
